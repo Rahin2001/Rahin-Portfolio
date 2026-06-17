@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahin M — Full-Stack Software Developer</title>
+<meta name="description" content="Rahin M — Full-Stack Software Developer specializing in React, Node.js, and AI-integrated ERP systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor pip -->
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<!-- Matrix-style background animation -->
+<canvas id="matrixCanvas" class="matrix-canvas" aria-hidden="true"></canvas>
+
+<!-- Noise overlay -->
+<div class="noise" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a href="#top" class="nav-mark">RM<span class="nav-mark-dot">.</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a href="#about"><span class="nav-num">01</span>about</a>
+    <a href="#stack"><span class="nav-num">02</span>stack</a>
+    <a href="#experience"><span class="nav-num">03</span>experience</a>
+    <a href="#projects"><span class="nav-num">04</span>projects</a>
+    <a href="#contact" class="nav-cta">say hello</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <p class="eyebrow"><span class="dot-live"></span>~/rahin-m — available for opportunities</p>
+
+    <h1 class="hero-title">
+      <span class="hero-title-line">I build the pipes</span>
+      <span class="hero-title-line">data flows through<span class="hero-cursor">_</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      Full-stack developer turning messy PDFs, ERP screens, and AI APIs into production systems
+      that ship. React, Node, and a habit of owning things end-to-end — frontend to database to deploy.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">view the work</a>
+      <a href="mailto:rahinmurali@gmail.com" class="btn btn-ghost">rahinmurali@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- Signature element: terminal window -->
+  <div class="terminal" id="terminal">
+    <div class="terminal-bar">
+      <div class="terminal-dots">
+        <span></span><span></span><span></span>
+      </div>
+      <span class="terminal-title">rahin@devbox: ~/portfolio</span>
+    </div>
+    <div class="terminal-body" id="terminalBody">
+      <p class="t-line"><span class="t-prompt">$</span> <span class="t-typed" id="tLine1"></span></p>
+      <p class="t-line t-line-2"><span class="t-out" id="tLine2"></span></p>
+      <p class="t-line t-line-3"><span class="t-prompt">$</span> <span class="t-typed" id="tLine3"></span></p>
+      <p class="t-line t-line-4"><span class="t-out" id="tLine4"></span></p>
+      <p class="t-line t-line-5"><span class="t-prompt">$</span> <span class="t-cursor-block" id="tCursor">&nbsp;</span></p>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to content">
+    <span>scroll</span>
+    <span class="scroll-cue-line"></span>
+  </a>
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section-head">
+    <span class="file-tag">~/about.md</span>
+    <h2 class="section-title">Profile</h2>
+  </div>
+
+  <div class="about-grid">
+    <p class="about-lead">
+      One habit that hasn't changed across every team I've joined: I take a feature from a vague
+      ticket or a Figma frame all the way to a deployed, monitored thing real people use.
+    </p>
+    <div class="about-body">
+      <p>
+        I'm a full-stack developer based in Coimbatore, working across React, Angular, and Node.js
+        to build enterprise web applications, ERP modules, and automation systems. I've worked on
+        everything from purchase order workflows to AI-assisted data extraction — picking up
+        whatever the system actually needs, rather than sticking to one narrow lane.
+      </p>
+      <p>
+        I'm comfortable being the only developer on a project as much as I am one voice in an agile
+        team — across two ERP companies and one independent build, I've shipped UI, business logic,
+        APIs, and database schema, then handed off something that holds up in production.
+      </p>
+    </div>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><span class="stat-num">1+</span><span class="stat-label">year in production</span></div>
+    <div class="stat"><span class="stat-num">3</span><span class="stat-label">companies / engagements</span></div>
+    <div class="stat"><span class="stat-num">5+</span><span class="stat-label">R&amp;D initiatives shipped</span></div>
+    <div class="stat"><span class="stat-num">20</span><span class="stat-label">days, solo PERN build</span></div>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="section section-alt" id="stack">
+  <div class="section-head">
+    <span class="file-tag">~/stack.json</span>
+    <h2 class="section-title">What I build with</h2>
+  </div>
+
+  <div class="stack-grid">
+    <div class="stack-card">
+      <h3>Frontend</h3>
+      <ul>
+        <li>React.js</li>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+      </ul>
+    </div>
+    <div class="stack-card">
+      <h3>Backend</h3>
+      <ul>
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>FastAPI</li>
+        <li>Django</li>
+      </ul>
+    </div>
+    <div class="stack-card">
+      <h3>Databases</h3>
+      <ul>
+        <li>PostgreSQL</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+    <div class="stack-card">
+      <h3>AI / Integrations</h3>
+      <ul>
+        <li>Prompt engineering</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="section-head">
+    <span class="file-tag">~/experience.log</span>
+    <h2 class="section-title">Where I've worked</h2>
+  </div>
+
+  <div class="timeline">
+
+    <article class="timeline-item">
+      <div class="timeline-marker"><span class="timeline-dot"></span></div>
+      <div class="timeline-content">
+        <div class="timeline-top">
+          <h3>React Full-Stack Developer</h3>
+          <span class="timeline-date">Nov 2025 – May 2026</span>
+        </div>
+        <p class="timeline-org">DevXIntel</p>
+        <ul class="timeline-list">
+          <li>Developed and maintained full-stack web application features using React.js, Node.js, and Express.js in an agile team environment.</li>
+          <li>Built and consumed REST APIs to connect frontend components with backend services and databases.</li>
+          <li>Worked across the stack on UI components, business logic, and data persistence layers.</li>
+        </ul>
+        <span class="timeline-tag">role concluded — company-wide reduction in workforce</span>
+      </div>
+    </article>
+
+    <article class="timeline-item">
+      <div class="timeline-marker"><span class="timeline-dot"></span></div>
+      <div class="timeline-content">
+        <div class="timeline-top">
+          <h3>React &amp; Angular Developer</h3>
+          <span class="timeline-date">Apr 2025 – Oct 2025</span>
+        </div>
+        <p class="timeline-org">GoodBooks ERP Technology Pvt. Ltd.</p>
+        <ul class="timeline-list">
+          <li>Developed and maintained enterprise ERP modules using React.js and Angular v19.</li>
+          <li>Built Purchase Order Management System features including PDF upload, real-time API data extraction, and file parsing logic.</li>
+          <li>Conducted 5+ R&amp;D initiatives on performance tuning, UI/UX improvements, and proof-of-concept implementations.</li>
+          <li>Integrated frontend applications with backend services using Node.js, Express, and PostgreSQL.</li>
+          <li>Collaborated with the DevOps team on deployments using PM2, Vite, and Nginx.</li>
+        </ul>
+        <span class="timeline-tag">role concluded — company-wide reduction in workforce</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section section-alt" id="projects">
+  <div class="section-head">
+    <span class="file-tag">~/projects/</span>
+    <h2 class="section-title">Things I've shipped</h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <article class="project-card project-card-feature">
+      <div class="project-top">
+        <span class="project-kicker">independent · 20 days · solo build</span>
+        <h3>Purchase Order Automation System</h3>
+        <p class="project-org">Rabwin Industries — Jul 2025 – Aug 2025</p>
+      </div>
+      <p class="project-desc">
+        A complete PERN-stack application that takes a purchase order PDF and turns it into a
+        confirmed SAP transaction, with no manual data entry. Designed, built, and deployed solo —
+        frontend, backend, database, and infrastructure.
+      </p>
+      <ul class="project-points">
+        <li>PDF upload flow for direct purchase order submission</li>
+        <li>AI-powered API extracts PO data and converts it to SAP-compatible format</li>
+        <li>Automated success/failure handling with instant client email notifications</li>
+        <li>Delivered as a scalable, production-ready system end-to-end</li>
+      </ul>
+      <div class="project-stack">
+        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>SAP integration</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-kicker">side project</span>
+        <h3>Cameograt</h3>
+        <p class="project-org">Full-Stack Video Sharing Platform</p>
+      </div>
+      <p class="project-desc">
+        A video-sharing platform built for developers and IoT learners, pulling together
+        YouTube, GitHub, AnyDesk, and ChatGPT in one place to learn and share.
+      </p>
+      <ul class="project-points">
+        <li>Video upload with category tagging</li>
+        <li>User authentication and profile system</li>
+        <li>Social features — follow, like/dislike, content filtering</li>
+      </ul>
+      <div class="project-stack">
+        <span>React.js</span><span>Node.js</span><span>MongoDB</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ EDUCATION + CERTS ============ -->
+<section class="section" id="education">
+  <div class="section-head">
+    <span class="file-tag">~/education.yml</span>
+    <h2 class="section-title">Education &amp; certifications</h2>
+  </div>
+
+  <div class="edu-grid">
+    <div class="edu-col">
+      <h3 class="edu-col-title">Education</h3>
+      <div class="edu-item">
+        <p class="edu-degree">Master of Computer Applications (MCA)</p>
+        <p class="edu-school">Dr. SNS Rajalakshmi College of Arts and Science</p>
+        <p class="edu-date">2023 – 2025</p>
+      </div>
+      <div class="edu-item">
+        <p class="edu-degree">Bachelor of Computer Applications (BCA)</p>
+        <p class="edu-school">KG College of Arts and Science</p>
+        <p class="edu-date">2020 – 2023</p>
+      </div>
+    </div>
+
+    <div class="edu-col">
+      <h3 class="edu-col-title">Certifications &amp; workshops</h3>
+      <div class="edu-item">
+        <p class="edu-degree">SAP Certified Development Associate</p>
+        <p class="edu-school">ABAP with SAP NetWeaver 7.50 — Scored 81%</p>
+        <p class="edu-date">Nov 2022</p>
+      </div>
+      <div class="edu-item">
+        <p class="edu-degree">Summer Internship</p>
+        <p class="edu-school">React with Django (Python)</p>
+        <p class="edu-date">May 2024</p>
+      </div>
+      <div class="edu-item">
+        <p class="edu-degree">Workshop</p>
+        <p class="edu-school">AWS Cloud &amp; CI/CD Concepts</p>
+        <p class="edu-date">Dec 2023</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact-grid" aria-hidden="true"></div>
+  <div class="contact-inner">
+    <span class="file-tag">~/contact.sh</span>
+    <h2 class="contact-title">Let's build<br>something that ships.</h2>
+    <p class="contact-sub">Open to full-stack roles and freelance builds. Based in Coimbatore — happy to work remote.</p>
+
+    <div class="contact-links">
+      <a href="mailto:rahinmurali@gmail.com" class="contact-link">
+        <span class="contact-link-label">Email</span>
+        <span class="contact-link-value">rahinmurali@gmail.com</span>
+      </a>
+      <a href="tel:+916379898544" class="contact-link">
+        <span class="contact-link-label">Phone</span>
+        <span class="contact-link-value">+91 63798 98544</span>
+      </a>
+      <a href="https://github.com/Rahin2001" class="contact-link" id="githubLink">
+        <span class="contact-link-label">GitHub</span>
+        <span class="contact-link-value">view profile →</span>
+      </a>
+      <a href="https://www.linkedin.com/in/rahinmuralidharan/" class="contact-link" id="linkedinLink">
+        <span class="contact-link-label">LinkedIn</span>
+        <span class="contact-link-value">view profile →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Designed &amp; built by Rahin M · <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
